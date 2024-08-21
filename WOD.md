@@ -1,6 +1,0 @@
-![0와드조회](https://github.com/user-attachments/assets/b5f10162-8fc3-43d6-887e-21358e8cea54)
-![1와드조회](https://github.com/user-attachments/assets/04201393-746a-4f91-a19f-f81f96757e08)
-![2와드시간라운드설정](https://github.com/user-attachments/assets/bb32afb1-47a3-47cd-aa74-2e9ce6f0a06f)
-![3와드종목추가생성](https://github.com/user-attachments/assets/2c8031f6-b186-40a0-9225-9a907069e714)
-![4와드랜덤생성](https://github.com/user-attachments/assets/e883d8af-949e-499d-bb49-c389a8f0236d)
-![5와드삭제](https://github.com/user-attachments/assets/23861e65-91cd-4e3f-bc74-cde6a46bf13e)
